@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Python
+.venv/
+.venv-models/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Browser page
+node_modules/
+dist/
+
+# Runtime files
+.run/
+.calls/
+outcomes/
+.cache/
+
+# Voice recordings and model weights
+voices/*.wav
+voices/*.txt
+*.safetensors
+
+.DS_Store

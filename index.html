@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EMI Voice Agent</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="eyebrow">LUMEN FINANCE</span>
+        <h1>EMI Voice Agent<span>.</span></h1>
+        <p>Pick a mock borrower, call them, and play their part.</p>
+      </header>
+      <section class="notice">
+        <strong>You’re speaking with AI.</strong> Speech and language models run
+        on this Mac.
+      </section>
+      <form id="access-form" hidden>
+        <label for="code">Demo access code</label>
+        <div class="row">
+          <input
+            id="code"
+            type="password"
+            autocomplete="off"
+            required
+            maxlength="256"
+          /><button>Unlock</button>
+        </div>
+      </form>
+      <section class="studio" aria-label="Voice controls">
+        <div class="orb" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p id="connection" role="status">Checking service…</p>
+        <div class="states">
+          <span id="listening">Microphone off</span
+          ><span id="response">Idle</span>
+        </div>
+        <div class="borrower">
+          <label for="borrower">Borrower to call</label>
+          <select id="borrower" disabled></select>
+          <p id="borrower-details" class="hint"></p>
+        </div>
+        <div class="controls">
+          <button id="start" disabled>Call</button
+          ><button id="mute" class="secondary" disabled>Mute</button
+          ><button id="end" class="secondary" disabled>End</button>
+        </div>
+        <button id="enable-audio" class="secondary" hidden>Enable sound</button>
+        <p class="hint">
+          Speak in English, Hindi, or a mix. You can interrupt at any time.
+        </p>
+      </section>
+      <p id="error" role="alert"></p>
+      <form id="fake-form" hidden>
+        <label for="text"
+          >Fake mode · text simulation (no microphone or speech playback)</label
+        >
+        <div class="row">
+          <input
+            id="text"
+            maxlength="2000"
+            placeholder="Namaste, kaise ho?"
+            required
+          /><button>Send</button>
+        </div>
+      </form>
+      <section class="conversation">
+        <h2>Conversation</h2>
+        <p id="empty">Your final transcript will appear here.</p>
+        <ol id="transcripts" aria-live="polite"></ol>
+      </section>
+      <section class="conversation" id="outcome-section" hidden>
+        <h2>Outcome record</h2>
+        <pre id="outcome"></pre>
+      </section>
+      <details>
+        <summary>Diagnostics</summary>
+        <p>
+          Timing events and audio settings only. Playback measurements are
+          browser observations, not proof of acoustic silence.
+        </p>
+        <button id="export" class="secondary">Export timing data</button>
+        <pre id="diagnostics"></pre>
+      </details>
+      <footer>One call at a time · Audio is not recorded</footer>
+    </main>
+    <script type="module" src="/src/browser/main.ts"></script>
+  </body>
+</html>

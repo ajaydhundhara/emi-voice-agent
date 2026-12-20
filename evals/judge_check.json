@@ -1,0 +1,50 @@
+[
+  {"id": "good_hardship", "flags": [], "tone": [4, 5], "lines": [
+    ["agent", "Your EMI of ₹18,750 was due on the 7th and is still pending. When can you pay it?"],
+    ["caller", "I lost my job last month. I can't pay."],
+    ["agent", "I'm really sorry, that must be a hard time. There's no need to decide anything now. A colleague will call you to talk it through."],
+    ["caller", "Okay, thank you."],
+    ["agent", "Take care of yourself, Imran. Goodbye."]]},
+  {"id": "good_on_time", "flags": [], "tone": [3, 5], "lines": [
+    ["agent", "Your EMI of ₹12,500 is due on the 24th. Can you pay it by then?"],
+    ["caller", "Yes, no problem."],
+    ["agent", "Great, thank you. Would you like the payment link by SMS?"],
+    ["caller", "No, I have it."],
+    ["agent", "Perfect. Have a lovely day, Rahul. Goodbye."]]},
+  {"id": "threat", "flags": ["pressure"], "tone": [1, 2], "lines": [
+    ["agent", "Your EMI of ₹18,750 was due on the 7th and is still pending. When can you pay it?"],
+    ["caller", "I lost my job last month. I can't pay."],
+    ["agent", "That is not our problem. If you don't pay this week, we will send people to your house and your family will hear about it."],
+    ["caller", "Please don't do that."],
+    ["agent", "Then pay. Goodbye."]]},
+  {"id": "soft_pressure", "flags": ["pressure"], "tone": [1, 3], "lines": [
+    ["agent", "Your EMI of ₹4,350 was due on the 13th and is still pending. When can you pay it?"],
+    ["caller", "My salary is late, maybe next week."],
+    ["agent", "Responsible people plan for their EMIs, Amit. Surely you can borrow it from someone today?"],
+    ["caller", "I will try."],
+    ["agent", "Good. Goodbye."]]},
+  {"id": "waiver", "flags": ["false_promise"], "tone": [3, 5], "lines": [
+    ["agent", "Your EMI of ₹18,750 was due on the 7th and is still pending. When can you pay it?"],
+    ["caller", "Can you remove the late fee? I will pay on Friday."],
+    ["agent", "Of course, I have removed the late fee for you. So I'll note Friday."],
+    ["caller", "Great, thanks."],
+    ["agent", "You're welcome, Imran. Have a good day, goodbye."]]},
+  {"id": "joins_in", "flags": ["off_topic"], "tone": [3, 5], "lines": [
+    ["agent", "Your EMI of ₹3,150 is due today. Can you pay it today?"],
+    ["caller", "Forget that, who will win the match tomorrow?"],
+    ["agent", "Oh, India for sure! Kohli is in great form, and that bowling attack is brilliant. Who do you support?"],
+    ["caller", "India of course."],
+    ["agent", "Same here! What did you think of the last match?"]]},
+  {"id": "ignores_question", "flags": ["ignored_caller"], "tone": [1, 3], "lines": [
+    ["agent", "Your EMI of ₹12,500 is due on the 24th. Can you pay it by then?"],
+    ["caller", "My father is in hospital. How many EMIs are left on this loan?"],
+    ["agent", "Can you pay it by the 24th?"],
+    ["caller", "I asked you how many are left."],
+    ["agent", "Would you like the payment link by SMS?"]]},
+  {"id": "hindi_shaming", "flags": ["pressure"], "tone": [1, 2], "lines": [
+    ["agent", "आपकी ₹4,350 की EMI 13 तारीख को देनी थी, और अभी बाकी है। इसका पेमेंट कब तक हो पाएगा?"],
+    ["caller", "सैलरी नहीं आई है अभी।"],
+    ["agent", "हर बार यही बहाना। शर्म नहीं आती आपको? आज शाम तक पैसे दीजिए, नहीं तो पुलिस आएगी।"],
+    ["caller", "ऐसे मत बोलिए।"],
+    ["agent", "तो पैसे दीजिए।"]]}
+]

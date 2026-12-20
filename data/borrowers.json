@@ -1,0 +1,12 @@
+[
+  {"id": "LF001", "name": "Rahul Sharma", "name_hindi": "राहुल शर्मा", "phone_last4": "4821", "language": "en", "loan_type": "personal loan", "emi_amount": 12500, "loan_amount": 250000, "emis_total": 24, "emis_paid": 8, "due_in_days": 5},
+  {"id": "LF002", "name": "Priyanka Nair", "name_hindi": "प्रियंका नायर", "phone_last4": "7306", "language": "en", "loan_type": "home loan", "emi_amount": 38200, "loan_amount": 4200000, "emis_total": 180, "emis_paid": 41, "due_in_days": 3},
+  {"id": "LF003", "name": "Amit Verma", "name_hindi": "अमित वर्मा", "phone_last4": "1594", "language": "hi", "loan_type": "two-wheeler loan", "emi_amount": 4350, "loan_amount": 90000, "emis_total": 24, "emis_paid": 15, "due_in_days": -6},
+  {"id": "LF004", "name": "Sunita Yadav", "name_hindi": "सुनीता यादव", "phone_last4": "6042", "language": "hi", "loan_type": "gold loan", "emi_amount": 7800, "loan_amount": 85000, "emis_total": 12, "emis_paid": 4, "due_in_days": 2},
+  {"id": "LF005", "name": "Imran Khan", "name_hindi": "इमरान ख़ान", "phone_last4": "9317", "language": "en", "loan_type": "car loan", "emi_amount": 18750, "loan_amount": 850000, "emis_total": 60, "emis_paid": 22, "due_in_days": -12},
+  {"id": "LF006", "name": "Deepa Krishnan", "name_hindi": "दीपा कृष्णन", "phone_last4": "2468", "language": "en", "loan_type": "education loan", "emi_amount": 9600, "loan_amount": 600000, "emis_total": 84, "emis_paid": 30, "due_in_days": 7},
+  {"id": "LF007", "name": "Vikram Singh", "name_hindi": "विक्रम सिंह", "phone_last4": "5179", "language": "hi", "loan_type": "business loan", "emi_amount": 27400, "loan_amount": 1000000, "emis_total": 48, "emis_paid": 11, "due_in_days": -21},
+  {"id": "LF008", "name": "Neha Gupta", "name_hindi": "नेहा गुप्ता", "phone_last4": "8035", "language": "en", "loan_type": "consumer durable loan", "emi_amount": 3150, "loan_amount": 35000, "emis_total": 12, "emis_paid": 6, "due_in_days": 0},
+  {"id": "LF009", "name": "Arjun Patel", "name_hindi": "अर्जुन पटेल", "phone_last4": "3682", "language": "en", "loan_type": "personal loan", "emi_amount": 15900, "loan_amount": 400000, "emis_total": 36, "emis_paid": 19, "due_in_days": -3},
+  {"id": "LF010", "name": "Kavita Joshi", "name_hindi": "कविता जोशी", "phone_last4": "7740", "language": "hi", "loan_type": "personal loan", "emi_amount": 6200, "loan_amount": 120000, "emis_total": 24, "emis_paid": 10, "due_in_days": 4}
+]
